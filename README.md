@@ -1,1 +1,1 @@
-# stock-price-prediction-mini-project-
+# mini project
